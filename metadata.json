@@ -1,0 +1,6 @@
+{
+  "name": "Projecte Nexus: LDAP Simulation",
+  "description": "Joc educatiu estil CTF per aprendre a configurar servidors LDAP, clients i perfils mòbils en Linux.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
